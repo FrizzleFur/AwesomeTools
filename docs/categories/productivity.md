@@ -52,6 +52,7 @@
 | [Hammerspoon](tools/hammerspoon/README.md) | 自动化工具 | macOS | 是 | 免费 |
 | [BetterTouchTool](tools/bettertouchtool/README.md) | 输入设备自定义 | macOS | 否 | 付费 |
 | [Alacritty](tools/alacritty/README.md) | 跨平台终端 | 跨平台 | 是 | 免费 |
+| [MilestoneInvoice](tools/milestone-invoice/README.md) | 免登录跨境开发者合规发票（W-8BEN / EU VAT / 里程碑分期） | Web | 否 | 免费/一次性付费 |
 
 ## 时间管理
 
