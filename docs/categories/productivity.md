@@ -52,6 +52,7 @@
 | [Hammerspoon](tools/hammerspoon/README.md) | 自动化工具 | macOS | 是 | 免费 |
 | [BetterTouchTool](tools/bettertouchtool/README.md) | 输入设备自定义 | macOS | 否 | 付费 |
 | [Alacritty](tools/alacritty/README.md) | 跨平台终端 | 跨平台 | 是 | 免费 |
+| [ScopeQuote](tools/scope-quote/README.md) | 免登录交互式自由职业报价与客户签收工具 | Web | 否 | 免费/一次性付费 |
 
 ## 时间管理
 
