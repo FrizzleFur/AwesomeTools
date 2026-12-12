@@ -70,6 +70,7 @@
 | [n8n](tools/n8n/README.md) | 工作流自动化 | 自托管 | 是 | 免费 |
 | [Make](tools/make/README.md) | 可视化自动化平台 | Web | 否 | 免费/付费 |
 | [Keyboard Maestro](tools/keyboard-maestro/README.md) | 键盘宏工具 | macOS | 否 | 付费 |
+| [Orkas](../tools/orkas/README.md) | 在桌面项目中协调 AI 智能体执行目标和重复任务 | macOS, Windows | 是 | 免费/付费 |
 
 ## 写作与编辑
 
